@@ -15,8 +15,6 @@ model_pipeline=Pipeline([('scaler',StandardScaler()),('classifier',LogisticRegre
 model_pipeline.fit(X_train,y_train)
 y_pred=model_pipeline.predict(X_test)
 
-
-
 print("Accuracy:",accuracy_score(y_test,y_pred))
 print("Precision:",precision_score(y_test,y_pred))
 print("Recall:",recall_score(y_test,y_pred))
